@@ -96,7 +96,6 @@ YUSEN LOGISTICS (FRANCE);TREMBLAY-EN-FRANCE;52.29B;250-499 sal.;https://annuaire
 CALBERSON ILE DE FRANCE;LEVALLOIS-PERRET;52.29A;200-249 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/393193875;recherche_entreprises;
 CEVA LOGISTICS EUROPE;COURBEVOIE;52.29B;200-249 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/542050315;recherche_entreprises;
 CONSEIL DE L EUROPE;STRASBOURG;99.00Z;200-249 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/778860080;recherche_entreprises;
-DOMAINE NATIONAL DE CHAMBORD;CHAMBORD;91.03Z;200-249 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/483258596;recherche_entreprises;
 ENTREPOTS ET TRANSPORTS BARBE (SEAFRIGO);LE HAVRE;52.29B;200-249 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/318084720;recherche_entreprises;
 FRANCE ACHAT INTERNATIONAL;AIX-EN-PROVENCE;46.90Z;200-249 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/404066524;recherche_entreprises;
 GEODIS D&E NORMANDIE;LEVALLOIS-PERRET;52.29A;200-249 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/393123724;recherche_entreprises;
@@ -312,6 +311,7 @@ AMBASSADE DE TURQUIE;PARIS;99.00Z;20-49 sal.;https://annuaire-entreprises.data.g
 AMBASSADE DU BRESIL;PARIS;99.00Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784347403;recherche_entreprises;
 AMBASSADE REPUBLIQUE DU MALI 1;PARIS;99.00Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784278921;recherche_entreprises;
 AMBASSADE ROYALE DE THAILANDE;PARIS;99.00Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/322829284;recherche_entreprises;
+AQUARIUM GEANT DE SAINT MALO;SAINT-MALO;91.03Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/399410265;recherche_entreprises;
 ARCACHON EXPANSION;ARCACHON;79.90Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/439504960;recherche_entreprises;
 ARTEUM MUSEES;PARIS;91.02Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/912789922;recherche_entreprises;
 ARTEXTYL;PARIS;46.90Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/402387328;recherche_entreprises;
@@ -321,7 +321,6 @@ BOURBON VOYAGES;SAINT-DENIS;79.11Z;20-49 sal.;https://annuaire-entreprises.data.
 BOURGOGNE VITI SERVICE (BVS);BEAUNE;46.18Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/333583953;recherche_entreprises;
 BR-UNITS (BR-EVENTS);PARIS;82.30Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/809873136;recherche_entreprises;
 BULTEAU SYSTEMS DISTRIBUTION;WAMBRECHIES;46.18Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/493472641;recherche_entreprises;
-BURGER FERON;DUNKERQUE;52.29B;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/518618939;recherche_entreprises;
 C'CHARTRES TOURISME;CHARTRES;79.90Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/879896447;recherche_entreprises;
 CARLES DIFFUSION FUNERAIRE (C.D.F);SONNAC;46.18Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/808872444;recherche_entreprises;
 CAROL'VOYAGES;PANTIN;79.11Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/351852215;recherche_entreprises;
@@ -449,7 +448,6 @@ SOREFAB;PONT-SCORFF;46.90Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/
 SPL AGENCE D'ATTRACTIVITE DE LA HAUTE MARNE (SPL AA52);CHAUMONT;79.90Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/952620466;recherche_entreprises;
 SPL CHARTRES METROPOLE EVENEMENTS (CHARTRES METROPOLE EVENEMENTS);CHARTRES;82.30Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/341526812;recherche_entreprises;
 SPL DE DEVELOPPEMENT TERRITORIAL ET TOURISTIQUE DU TERRITOIRE DE DEAUVILLE;DEAUVILLE;79.90Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/824647606;recherche_entreprises;
-SPL ECLAT (EVENEMENT, CULTURE, LOISIRS, ARTS, TERRITOIRE);NIMES;91.03Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/830194502;recherche_entreprises;
 SPL TOURISME EN PAYS DE SAINT OMER;SAINT-OMER;79.90Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/850034885;recherche_entreprises;
 SVM SOCIETE DE VOYAGES MALOUINS;SAINT-MALO;79.11Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/497531350;recherche_entreprises;
 SYLTOURS;BOULOGNE-BILLANCOURT;79.12Z;20-49 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/322108051;recherche_entreprises;
@@ -481,6 +479,7 @@ AGENCE THE KUB;BORDEAUX;82.30Z;10-19 sal.;https://annuaire-entreprises.data.gouv
 AGENCE TOURISTIQUE STE CLAIRE;CAYENNE;79.11Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/315873455;recherche_entreprises;
 ALLU EUROPE (ALLU);PARIS;46.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/882145303;recherche_entreprises;
 AMBASSADE D IRAK;PARIS;99.00Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784347742;recherche_entreprises;
+AMBASSADE DE FINLANDE;PARIS;99.00Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784305526;recherche_entreprises;
 AMBASSADE DE POLOGNE;PARIS;99.00Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/775665755;recherche_entreprises;
 AMBASSADE DE SUEDE;PARIS;99.00Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784656662;recherche_entreprises;
 AMBASSADE DU SULTANAT D OMAN;PARIS;99.00Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/302411012;recherche_entreprises;
@@ -497,6 +496,7 @@ AXANS;ORLEANS;79.11Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entrep
 BERNARD MAGREZ LUXURY WINE EXPERIENCE;PESSAC;82.30Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/492418108;recherche_entreprises;
 BUREAU CULTUREL AMBASSADE ETAT DU KOWEIT;PARIS;99.00Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/326347028;recherche_entreprises;
 C.P QUADS LOISIRS (LES PETITS COUVERTS);AUGY;82.30Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/444842751;recherche_entreprises;
+CAMELEON (CAMELEON ORGANISATIONS);MORZINE;79.12Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/419909585;recherche_entreprises;
 CAPITALES TOURS;PARIS;79.12Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/311810824;recherche_entreprises;
 CED;QUINSAC;46.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/791676489;recherche_entreprises;
 CHAIGNEAU VOYAGES;POUZAUGES;79.12Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/379275928;recherche_entreprises;
@@ -504,6 +504,7 @@ CHOLET VOYAGES;SEVREMOINE;79.12Z;10-19 sal.;https://annuaire-entreprises.data.go
 CITE DES ELECTRICIENS;BRUAY-LA-BUISSIERE;91.03Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/130026297;recherche_entreprises;
 CIVI LING;SAINT-BRIEUC;79.12Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/433219771;recherche_entreprises;
 CLISSON SEVRE LOIRE TOURISME;CLISSON;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/923832380;recherche_entreprises;
+COMET BUILDING SERVICES;PARIS;82.30Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/909217481;recherche_entreprises;
 CONSEIL VOYAGE ATLANTIQUE;GOND-PONTOUVRE;79.11Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/352423248;recherche_entreprises;
 CONSULAT GENERAL D'ITALIE;LYON 6EME;99.00Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/434168266;recherche_entreprises;
 CONTRASTES (PPRM);NICE;82.30Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/432397792;recherche_entreprises;
@@ -563,6 +564,7 @@ LOISIRALP;THONON-LES-BAINS;46.18Z;10-19 sal.;https://annuaire-entreprises.data.g
 MISTRAL SERVICES (MISTRAL SERVICES);AUBAGNE;52.29A;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/498407352;recherche_entreprises;
 MOMO LA RECUP;AMIENS;46.18Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/489491985;recherche_entreprises;
 MULTIMODAL TRANSP LOGISTIQUE SCE M.T.L.S;AULNAY-SOUS-BOIS;52.29B;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/479997769;recherche_entreprises;
+MUSEE ARCHEOLOGIQUE DE LA BATAILLE DE GERGOVIE DIT MUSEE DE GERGOVIE;LA ROCHE-BLANCHE;91.02Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/879241016;recherche_entreprises;
 MUSEE YVES SAINT LAURENT - PARIS;PARIS;91.02Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/418424099;recherche_entreprises;
 NOVATEAM;PARIS;82.30Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/441653474;recherche_entreprises;
 OCYTRANS;LOUVIGNY;52.29A;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/792451478;recherche_entreprises;
@@ -581,7 +583,6 @@ OFFICE DE TOURISME INTERCOMMUNAL COEUR ET COTEAUX DU COMMINGES;SAINT-GAUDENS;79.
 OFFICE DE TOURISME INTERCOMMUNAL SISTERONAIS BUECH (OTI SISTERONAIS BUEC);SISTERON;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/825069693;recherche_entreprises;
 OFFICE DE TOURISME INTERCOMMUNAUTAIRE DESTINATION BRENNE;ROSNAY;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/833425267;recherche_entreprises;
 OFFICE DE TOURISME LANDES ATLANTIQUE SUD (OTI MACS);CAPBRETON;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/824285084;recherche_entreprises;
-OFFICE DU TOURISME;COGNAC;79.11Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/781196837;recherche_entreprises;
 OFFICE DU TOURISME DE GUINGAMP - BAIE DE PAIMPOL;PAIMPOL;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/510100258;recherche_entreprises;
 OFFICE DU TOURISME ET DES CONGRES DU GRAND CHALON (OFFICE DU TOURISME ET CONGRES);CHALON-SUR-SAONE;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/513566471;recherche_entreprises;
 OFFICE DU TOURISME HAUT BUGEY (OTHB);OYONNAX;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/831498381;recherche_entreprises;
@@ -595,6 +596,7 @@ PACHA TOURS;PARIS;79.12Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/en
 PEDRETTI SOLUTIONS;LA MOTTE-SERVOLEX;52.29B;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/530862895;recherche_entreprises;
 PHARMEVIDENCE;LYON;46.18Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/843082934;recherche_entreprises;
 PHENIX MAG;AIX-EN-PROVENCE;46.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/903056976;recherche_entreprises;
+PRAZ DE LYS SOMMAND TOURISME;TANINGES;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/776627721;recherche_entreprises;
 PREMIERE LOGE;PARIS;79.90Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/519761431;recherche_entreprises;
 PRIMEVER INTERNATIONAL;AGEN;52.29B;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/811156363;recherche_entreprises;
 REGIE AUTON.  MUSEE D'ART CONTEMPORAIN;NIMES;91.02Z;10-19 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/428083315;recherche_entreprises;
@@ -665,6 +667,7 @@ GROTTES DE CAZELLE;LES EYZIES;91.03Z;6-9 sal.;https://annuaire-entreprises.data.
 HANDELSE (HANDELSE);FLEURY-LES-AUBRAIS;82.30Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/529400459;recherche_entreprises;
 HORIZON MARINE (HORIZON MARINE);LA ROCHELLE;91.03Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/907999080;recherche_entreprises;
 ILLUSION NICE;NICE;91.02Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/981871668;recherche_entreprises;
+JEANNE D'ARC VOYAGES;ROUEN;79.11Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/307132118;recherche_entreprises;
 LA VILLA DATRIS;BONNIEUX;91.02Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/534491352;recherche_entreprises;
 LAUREA VOYAGES;LA ROCHE-SUR-YON;79.11Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/398209965;recherche_entreprises;
 LIESSES VOYAGES;LYON;79.11Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/448683870;recherche_entreprises;
@@ -675,7 +678,6 @@ MUSEE DE MOUGINS;MOUGINS;91.02Z;6-9 sal.;https://annuaire-entreprises.data.gouv.
 NEMO MARINE SERVICES;VALLAURIS;46.18Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/449974260;recherche_entreprises;
 OFFICE DE TOURISME DE PUISAYE FORTERRE (OTPF);SAINT-FARGEAU;79.90Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/833803513;recherche_entreprises;
 OFFICE DE TOURISME DES BASTIDES DORDOGNE PERIGORD;MONPAZIER;79.90Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/827606666;recherche_entreprises;
-OFFICE DE TOURISME DU CANAL DU MIDI AU SAINT CHINIAN;PUISSERGUIER;79.90Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/813053501;recherche_entreprises;
 OFFICE DE TOURISME DU PAYS DES ABERS;PLABENNEC;79.90Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/519037121;recherche_entreprises;
 OFFICE DE TOURISME DU PAYS DU VAL D ADOUR;MAUBOURGUET;79.90Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/838189421;recherche_entreprises;
 OFFICE DE TOURISME DU PAYS HORLOGER;LE RUSSEY;79.90Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/830027124;recherche_entreprises;
@@ -690,6 +692,7 @@ PROMZ HOTEL (PROMZ HOTEL - GRAND TOUR);PARIS;79.90Z;6-9 sal.;https://annuaire-en
 RAGNINI MARBRES;MOUGINS;46.18Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/538716051;recherche_entreprises;
 ROYAL FIRST TRAVEL (ROYAL FIRST TRAVEL);CHARENTON-LE-PONT;79.12Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/408886612;recherche_entreprises;
 SAINTE CLAIRE VOYAGES IDF OUEST;CAYENNE;79.11Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/801599929;recherche_entreprises;
+SARL LACORDAIRE;VENCE;91.02Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/411396229;recherche_entreprises;
 SAS DANUBE;CHEVANNES;79.11Z;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/833688351;recherche_entreprises;
 SMART MOBILE;MOUANS-SARTOUX;46.19B;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/812088896;recherche_entreprises;
 SOCIETE ANGEVINE DE TRANSPORT ET DE DISTRIBUTION (SATD PHM GROUP) (SATD);SAINT-BARTHELEMY-D'ANJOU;52.29A;6-9 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/329381388;recherche_entreprises;
@@ -715,13 +718,11 @@ ASSOCIATION PALEODECOUVERTES;ROMPON;91.02Z;3-5 sal.;https://annuaire-entreprises
 BABOU'SOL;L'AIGUILLON-LA-PRESQU'ILE;46.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/498310572;recherche_entreprises;
 BALMAGA;PARIS;82.30Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/810616375;recherche_entreprises;
 BREIZH CURIOSITY LAB;VANNES;82.30Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/824590244;recherche_entreprises;
-CDLVAM;NICE;46.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/900603986;recherche_entreprises;
 COLLINEIGE LIMITED;LOSELEY PARK 1-2 HOME FARM GUILDFORD ROYAUME-UNI;79.11Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/401206636;recherche_entreprises;
 D DAY OMAHA;VIERVILLE-SUR-MER;91.03Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/423495936;recherche_entreprises;
 DELEGATION DU GOUVERNEMENT DE LA CATALOGNE EN FRANCE;PL SAINT JAUME BARCELONE PALAU GENERALIT CATALUNYA ESPAGNE;99.00Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/481327666;recherche_entreprises;
 DIRECT DESTOCK;VALENCE;46.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/500242896;recherche_entreprises;
 DISCHAMP ENERGIES DEVELOPPEMENT;CHAMALIERES;46.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/914870704;recherche_entreprises;
-ECOMUSEE DU MARAIS SALANT;LOIX;91.02Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/411762875;recherche_entreprises;
 ELLIPSE VOYAGE;BEZIERS;79.12Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/354056400;recherche_entreprises;
 ENERGYS BATTERIES FRANCE;STEINBRUNN-LE-BAS;46.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/831445424;recherche_entreprises;
 ESPACE CULTUREL GACHA;PARIS;91.02Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/814856464;recherche_entreprises;
@@ -751,8 +752,6 @@ NORD SUD SERVICES (HAJ ALI);LES MUREAUX;52.29A;3-5 sal.;https://annuaire-entrepr
 OFFICE DE TOURISME INTERCOMMUNAL GRAND PARIS SEINE & OISE;AUBERGENVILLE;79.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/880590807;recherche_entreprises;
 OFFICE DE TOURISME INTERCOMMUNAL MARCHES DU VELAY-ROCHEBARON;MONISTROL-SUR-LOIRE;79.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/830495289;recherche_entreprises;
 OFFICE DU TOURISME SUD AFRICAIN;AFRIQUE DU SUD;99.00Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/775753742;recherche_entreprises;
-OFFICE NAT BELGE DU TOURISME;BELGIQUE;99.00Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/775748742;recherche_entreprises;
-OFFICE NATIONAL DU TOURISME SUISSE;MORGARTENSTRASSE 5A 8004 ZURICH SUISSE;99.00Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/775752421;recherche_entreprises;
 PIERFIL;PARIS;46.90Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/312756794;recherche_entreprises;
 RC COMM;PERIGUEUX;46.18Z;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/380786574;recherche_entreprises;
 RESEAU EXPRESS;HEROUVILLE-SAINT-CLAIR;52.29B;3-5 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/440986818;recherche_entreprises;
@@ -770,6 +769,7 @@ TRANSPORTS M.S.;VIOLAY;52.29A;3-5 sal.;https://annuaire-entreprises.data.gouv.fr
 AMBASSADE DE BULGARIE;PARIS;99.00Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784305377;recherche_entreprises;
 AMBASSADE DE GRECE EN FRANCE;PARIS;99.00Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784655953;recherche_entreprises;
 AMBASSADE REPUBLIQ POPUL BENIN;PARIS;99.00Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784656795;recherche_entreprises;
+AMBASSADE REPUBLIQUE ISLAMIQUE IRAN;PARIS;99.00Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784656753;recherche_entreprises;
 ANDREE CHALULEAU PHOTO&CO (ANDREE CHALULEAU PHOTO&CO SASU);SAINT-DENIS;91.02Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/809998123;recherche_entreprises;
 ARENE EVENEMENTS;PARIS;82.30Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/414979146;recherche_entreprises;
 ASS DU MUSEE YVES BRAYER;PARIS;91.02Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/383321858;recherche_entreprises;
@@ -779,6 +779,7 @@ ATELIER DU ROUGE-GORGE;NAUCELLE;91.03Z;1-2 sal.;https://annuaire-entreprises.dat
 BAYARD DIGITAL;PARIS;82.30Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/752717116;recherche_entreprises;
 BROUSSE SHOP;COLOMBES;46.90Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/929548501;recherche_entreprises;
 BUREAU CULTUREL DE L AMBASSADE RAE;PARIS;99.00Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/784656522;recherche_entreprises;
+CESAR;TAULIGNAN;91.02Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/884650375;recherche_entreprises;
 CEVA LOGISTICS FVL FRANCE;COURBEVOIE;52.29B;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/843839523;recherche_entreprises;
 CLEAN BOX;MIRIBEL;46.90Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/849022322;recherche_entreprises;
 COULEUR LAVANDE;AVIGNON;91.02Z;1-2 sal.;https://annuaire-entreprises.data.gouv.fr/entreprise/531655819;recherche_entreprises;
@@ -830,10 +831,8 @@ ARMORUM;LIMOGES;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/e
 ART & ANTIQUITIES INVESTMENT;CLAMART;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/752163907;recherche_entreprises;
 ART CONSEIL INTERNATIONAL;PARIS;82.30Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/384599155;recherche_entreprises;
 ARTS ET BAINS;VILLENEUVE-LES-SABLONS;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/510442270;recherche_entreprises;
-ASS AMIS MUSEE COMPAGNIE INDES;LORIENT;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/404385759;recherche_entreprises;
 ASS ARVEL;VILLEURBANNE;79.12Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/784287567;recherche_entreprises;
 ASS COOP REGION DOCUMENT INFO ALSACE;COLMAR;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/353004419;recherche_entreprises;
-ASS DE GESTION DU MUSEE DU PAPIER PEINT;RIXHEIM;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/412235012;recherche_entreprises;
 ASS DEPART LA CULTURE BIBLIOTHEQUE TOUS;NANTES;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/786020461;recherche_entreprises;
 ASS DES AMIS DE JEAN MOREAU;SAINT-GERAND-DE-VAUX;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/411729718;recherche_entreprises;
 ASS FRATERNITE BLANCHE UNIVERSELLE;SEVRES;82.30Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/785451030;recherche_entreprises;
@@ -842,8 +841,9 @@ ASS MUSEE & HISTOIRE DU RESEAU NATIONAL;BLAGNAC;91.03Z;sans salarié;https://ann
 ASS REGISTRE INTERNATIONAL BATEAUX RHIN;ROTTERDAM SCHIEDAMS SCHESINGEL PAYS-BAS;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775751423;recherche_entreprises;
 ASSOCIATION ALBI PATRIMOINE;ALBI;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/315768853;recherche_entreprises;
 ASSOCIATION ARCHEOLOGIQUE OS (OS);SAINTE-HELENE;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/393563697;recherche_entreprises;
+ASSOCIATION CHATEAU ACCUEIL;PARIS;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/350087623;recherche_entreprises;
 ASSOCIATION CITE DES CLIMATS ET VINS DE BOURGOGNE;BEAUNE;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/853953792;recherche_entreprises;
-ASSOCIATION DES AMIS DU MUSEE TAURIN D'ARLES (AMTA);ARLES;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/879815702;recherche_entreprises;
+ASSOCIATION DES AMIS DES ARTS;CHILLY-MAZARIN;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/105099725;recherche_entreprises;
 ASSOCIATION EN QUOTES;PARIS;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/993940626;recherche_entreprises;
 ASSOCIATION GALERIE SHAURA PARIS;PARIS;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/105953046;recherche_entreprises;
 ASSOCIATION PARENTS D'ELEVES;COUTANCES;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/780878591;recherche_entreprises;
@@ -859,7 +859,6 @@ BORDEAUX WINE EVENTS;BORDEAUX;91.02Z;sans salarié;https://annuaire-entreprises.
 BREIZH ODYSSEE;VANNES;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/894176627;recherche_entreprises;
 BRITISH OVERSEAS AIRWAYS AG;ROYAUME-UNI;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775749724;recherche_entreprises;
 BUREAU CONSULAIRE DU PORTUGAL;PARIS;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/329167407;recherche_entreprises;
-BUREAU INTERNATIONAL TRAVAIL (BIT);SUISSE;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775753163;recherche_entreprises;
 C & BO LUXURY;SAINT-PAUL;46.19B;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/822671558;recherche_entreprises;
 CAPARAM;SAINT-DENIS;52.29B;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/991740739;recherche_entreprises;
 CENTRALE FRAIS EXPORT;PARIS;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/892137894;recherche_entreprises;
@@ -883,6 +882,7 @@ CONSULAT DE SLOVAQUIE;L AMBASSADOR 38 BD DES MOULINS MONACO MONACO;99.00Z;sans s
 CONSULAT GENERAL PORTUGAL;PARIS;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/784656126;recherche_entreprises;
 COOPERATIVE D'APPROVISIONNEMENTS BIOLOGIQUES;ATHIS-MONS;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/519570543;recherche_entreprises;
 COUTANCES TOURISME PORTES DU COTENTIN (COUTANCES TOURISME) (CTPC);COUTANCES;79.90Z;0 salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/809260672;recherche_entreprises;
+CREA'DECO SECONDE VIE 07;LAMASTRE;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/105856215;recherche_entreprises;
 CRUZ DIEZ FONDATION;C/O THE MUSEUM OF FINE ARTS PO BOX 6826 HOUSTON TEXAS ETATS-UNIS;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/510395601;recherche_entreprises;
 DBS MARKET EXCHANGE;VERSAILLES;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/790486567;recherche_entreprises;
 DELEGATION CHAMBRE DE COMMERCE DE SARRE;ALLEMAGNE;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775746589;recherche_entreprises;
@@ -903,15 +903,17 @@ ETUDES GESTION TRANSIT (EGETRA);PARIS;52.29B;sans salarié;https://annuaire-entr
 EUROPE AL COMPANY;MARSEILLE;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/979111697;recherche_entreprises;
 EUROSERVICES VOYAGES;PARIS;79.12Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/732014014;recherche_entreprises;
 EVASION - ARTISAN VOYAGISTE;GUILHERAND-GRANGES;79.11Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/980466973;recherche_entreprises;
+FIMCARE;BAIE-MAHAULT;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/910590876;recherche_entreprises;
 FIVE ACES RETAIL FRANCE;BRIVE-LA-GAILLARDE;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/101914463;recherche_entreprises;
 FLINK (FLINK FRANCE);PARIS;46.19B;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/897639803;recherche_entreprises;
 FONDATION BULL;1040 BRUXELLES 41 R DE TERVUEREN BELGIQUE;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/398408682;recherche_entreprises;
+FONDS BUSTAMANTE ARLES;ARLES;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/102458718;recherche_entreprises;
 FREE DISTRIB;EVRY-COURCOURONNES;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/794486514;recherche_entreprises;
+GALERIE DUBURE;USSEL;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/106988793;recherche_entreprises;
 GARNIER LOGISTICS (G-LOG);LOUDEAC;46.19B;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/809971021;recherche_entreprises;
 GEN CONSERV COLLECT PUBLIQ FRANCE (A G C C P F);LA ROCHE-SUR-YON;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/480716133;recherche_entreprises;
 GESTION DE BEZIERS ANTIQUE (G.B.A.);VEZAC;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/879388569;recherche_entreprises;
 GOLFE DU MORBIHAN VANNES TOURISME;VANNES;79.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/789660784;recherche_entreprises;
-GRAFFITI;SAINT-FARGEAU-PONTHIERRY;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/885131169;recherche_entreprises;
 GROUPE NDC (DOMAINE DE LA PETITE COUERE);SEGRE-EN-ANJOU BLEU;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/786268383;recherche_entreprises;
 HANRO AG;CHE 4410 LIESTAL BENZBURWEG 18 SUISSE;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/353041536;recherche_entreprises;
 HORIZONS NOUVEAUX VOYAGES;PARIS;79.11Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/306663840;recherche_entreprises;
@@ -930,24 +932,23 @@ L'ATELIER DU QUAI;MEUNG-SUR-LOIRE;91.02Z;sans salarié;https://annuaire-entrepri
 L3P;L'HERMITAGE;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/843908021;recherche_entreprises;
 LA COMPAGNIE DU MARQUAGE (CDM);SAINT-QUENTIN;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/891619678;recherche_entreprises;
 LA FABRIQUE MULOT ET PETITJEAN (LA FABRIQUE DE PAIN D'EPICES);DIJON;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/830202321;recherche_entreprises;
-LA GALERIE DU PALAIS;MONTAUBAN;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/885042333;recherche_entreprises;
 LA TRAVERSE;ARGENTEUIL;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/107004962;recherche_entreprises;
 LABORATOIRE NATHALIE B.;PARIS;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/383101250;recherche_entreprises;
 LE CHEVALIER BLANC DU QUEYRAS;GAP;91.03Z;0 salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/984188425;recherche_entreprises;
-LE GRENIER DE FINALA -CONSERVATOIRE DE LA MUSIQUE MECANIQUE ET DE LA VIE D'AUTREFOIS;HUSSEREN-WESSERLING;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/104184445;recherche_entreprises;
 LE HALL DES AFFAIRES;PARIS;46.19B;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/316788355;recherche_entreprises;
 LEA;PARIS;46.19B;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/421452079;recherche_entreprises;
-LES AMIS D'HENRI BIDAULD ET DES PEINTRES DE ROSSILLON;ROSSILLON;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/107307068;recherche_entreprises;
 LES AMIS DE L'EGLISE DES JESUITES DE MOLSHEIM;MOLSHEIM;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/924732753;recherche_entreprises;
 LES AMIS DE VEZ;PARIS;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/411111891;recherche_entreprises;
 LES FLORALIES TRANCHAISES STE;LA TRANCHE-SUR-MER;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/786479329;recherche_entreprises;
 LES MACHINES A NOURRIR LE MONDE;CLAIRVAUX-LES-LACS;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/646350496;recherche_entreprises;
 LES PETITES PIERRES PRECIEUSES (LPPP);PUGET-SUR-ARGENS;82.30Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/897732582;recherche_entreprises;
 LES PIERRES D'AURELE;SAINT GEORGES SUR CHER;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/520303892;recherche_entreprises;
+LES ZINZOLINS;ORLEANS;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/105038467;recherche_entreprises;
 LIGUE DES ETATS ARABES;EGYPTE;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775753726;recherche_entreprises;
 LIVRADOIS MONTS DU FOREZ;PARIS;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775665953;recherche_entreprises;
 LOREN DISTRIBUTION;PARIS;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/488330507;recherche_entreprises;
 LUDIVINE ENERGY;CRAPONNE;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/522366046;recherche_entreprises;
+MAP HANDLING FREIGHT;CAGNES-SUR-MER;52.29B;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/515204675;recherche_entreprises;
 MEDIATOR;GRENOBLE;91.03Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/404060246;recherche_entreprises;
 MEDITERRANEENNE DE FRET (MDT) (MDT);CLICHY;52.29A;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/941650418;recherche_entreprises;
 MEMOIRE DE L ART (ASSO);MORET-LOING-ET-ORVANNE;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/501902126;recherche_entreprises;
@@ -972,11 +973,13 @@ OFFICE DE TOURISME MONTS ET VALLEES OUEST CREUSE;BENEVENT-L'ABBAYE;79.11Z;sans s
 OFFICE MUNICIPAL DU TOURISME;GREOUX-LES-BAINS;79.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/351692413;recherche_entreprises;
 OFFICE NAT ITALIEN DE TOURISM;ITALIE;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775747074;recherche_entreprises;
 OFFICE NAT TOURISME ROUMAIN;ROUMANIE;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/775746761;recherche_entreprises;
+OFFICE TOURISME DE SRI LANKA;228 HAVELOCK ROAD SRI LANKA  CEYLAN;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/325894285;recherche_entreprises;
 ONDOOFENI;SAINT-LAURENT-DU-MARONI;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/813637550;recherche_entreprises;
 ORGANI CONJOINTE COOPE MATIERE ARMEMENT (OCCAR);GODESBERGER ALLEE 140 53175 BONN ALLEMAGNE;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/442666947;recherche_entreprises;
 OTAN;26 RUE 31110 BRUXELLES BD LEOPOLD III BELGIQUE;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/785149329;recherche_entreprises;
 OVERSEAS ECONOMIC COOPERATION FUND JAPAN;4 OHT EMACHI 1 CHOME TOKYO JAPON;99.00Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/331302349;recherche_entreprises;
 OVPN;ROUEN;79.11Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/324082478;recherche_entreprises;
+PLUME ART PROJECTS;PARIS;91.02Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/106244536;recherche_entreprises;
 PRO-MEDICAL (PRO-MEDICAL);CAGNES-SUR-MER;46.18Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/788995967;recherche_entreprises;
 PROMEXPO;ROSAY-SUR-LIEURE;82.30Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/408372589;recherche_entreprises;
 PV PROD NXT;PARIS;46.90Z;sans salarié;https://annuaire-entreprises.data.gouv.fr/entreprise/101781532;recherche_entreprises;
@@ -3006,6 +3009,7 @@ CENTRE SOCIAL ET CULTUREL DE LA ROBERTSA;78 rue du Docteur Francois 67000 STRASB
 CENTRE SOCIAL ET CULTUREL DENISE CACHEUX;45 RUE LAZARE GARREAU 59000 LILLE;Action sociale sans hébergement n.c.a.;;;lba;
 CENTRE SOCIAL ET CULTUREL LAVIEU CENTRE VILLE;1 PLACE BAUDELAIRE 42400 SAINT-CHAMOND;Action sociale sans hébergement n.c.a.;;;lba;
 CENTRE SOCIAL IMAGINE;22 BOULEVARD PIERRE MENDES FRANCE 59370 MONS-EN-BARŒUL;Autres activités récréatives et de loisirs;;;lba;
+CENTRE SOCIAL RURAL;4 rue des Ecoles 60850 LE COUDRAY-SAINT-GERMER;Action sociale sans hébergement n.c.a.;;;lba;
 CENTRE SOCIO CULTUREL RAIL ATAC;1 rue du Paradis 59720 LOUVROIL;Action sociale sans hébergement n.c.a.;;;lba;
 CENTRE SOCIO EDUCATIF;PLACE GEORGES DEGROOTE 59190 HAZEBROUCK;Autres activités récréatives et de loisirs;;;lba;
 CENTRES COS GLASBERG;25 av du Mal de Lattre de Tassigny 33140 VILLENAVE-D'ORNON;Hébergement social pour adultes et familles en difficultés et autre hébergement social;;;lba;
@@ -3595,7 +3599,6 @@ CYRUS HEREZ;22 RUE DE L'ALMA 35000 RENNES;Autres activités auxiliaires de servi
 CYRUS INDUSTRIE;56 RUE DES GAROTTIERES 44115 HAUTE-GOULAINE;Ingénierie, études techniques;;;lba;
 D D A O;RUE DE LA TOUR 44860 SAINT-AIGNAN-GRANDLIEU;Affrètement et organisation des transports;;;lba;
 D'ANA CREATION-KLIPS ACCESS-BOARD26-TAL ACCESS BABY BOUCLE  ANDY PRODUCT-ACCESS STYL-CBBS;19 avenue des Bruyeres 69150 DECINES-CHARPIEU;Commerce de gros (commerce interentreprises) d'autres biens domestiques;;;lba;
-D'DESIGN;Les Fortes Terres 60680 Jonquières;Commerce de gros (commerce interentreprises) de fleurs et plantes;;;lba;
 D'UNE IDEE L'AUTRE;14 RUE FAUTRAS 29200 BREST;Conseil en relations publiques et communication;;;lba;
 D.A.G. IMPORT;81 ANCIENNE ROUTE NATIONALE 7 69570 DARDILLY;Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le commerce et les services;;;lba;
 D.C.T FRANCE;3 boulevard des Minimes 31200 TOULOUSE;Commerce de gros (commerce interentreprises) d'appareils électroménagers;;;lba;
@@ -8798,6 +8801,7 @@ SAS DENNIEL;Creac H Carnel 29460 IRVILLAC;Culture de céréales (à l'exception 
 SAS DURAND;3 RUE HELENE BOUCHER 35235 THORIGNE-FOUILLARD;Travaux de peinture et vitrerie;;;lba;
 SAS ENT. DELAFORGE EMMANUEL ET FILS;1 RUE DU MOULIN 60210 SOMMEREUX;Travaux de couverture par éléments;;;lba;
 SAS ENTREPRISE MOLLIERE;93 ROUTE DE BLOIS 45740 LAILLY-EN-VAL;Travaux d'installation d'équipements thermiques et de climatisation;;;lba;
+SAS G. LEFEBVRE;68 rue Villeneuve 92110 CLICHY;Travaux de couverture par éléments;;;lba;
 SAS GEOCET;83 route de Creon 33750 SAINT-GERMAIN-DU-PUCH;Ingénierie, études techniques;;;lba;
 SAS GIMONET;25 RUE DES CHATELLIERS 45000 ORLEANS;Travaux de peinture et vitrerie;;;lba;
 SAS GODE;15 RUE DU GENERAL AUGEREAU 02420 LE CATELET;Commerce de gros (commerce interentreprises) de matériel agricole;;;lba;
@@ -10288,7 +10292,6 @@ VINCENT TINSEAUX;2 RUE AUX MULETS 80100 ABBEVILLE;Fabrication de matériel médi
 VINCI CONSTRUCTION SERVICES PARTAGES;22 RUE THIERRY SABINE 33700 MERIGNAC;Construction de routes et autoroutes;;;lba;
 VINCI ENERGIES SYSTEMES D INFORMATION;1 Mail de la Petite Espagne 93210 SAINT-DENIS;Conseil en relations publiques et communication;;;lba;
 VINCI FACILITIES;190 rue du Clocher de Vezelise 54230 CHAVIGNY;Travaux d'installation électrique dans tous locaux;;;lba;
-VINCI IMMOBILIER PROMOTION;2313 boulevard de La Defense 92000 NANTERRE;Promotion immobilière de logements;;;lba;
 VINGCARD INHOVA;31 rue de Verdun 92150 SURESNES;Commerce de gros (commerce interentreprises) de composants et d'équipements électroniques et de télécommunication;;;lba;
 VINIRE;1ERE AVENUE 06510 CARROS;Ingénierie, études techniques;;;lba;
 VIRTUAL 57;57290 Fameck;Autres activités récréatives et de loisirs;;;lba;
